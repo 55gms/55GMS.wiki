@@ -17,7 +17,7 @@ This is assuming you have a Linux VPS.
 ```cd 55GMS && npm install``` 
 
 5. Start the program using pm2
-/
+\
 ```pm2 start index.js```
 
 
