@@ -1,8 +1,7 @@
 This is assuming you have a Linux VPS.
 
 1. Install Node.js
-```curl -fsSL https://deb.nodesource.com/setup_21.x | sudo -E bash - &&\
-sudo apt-get install -y nodejs ```
+```curl -fsSL https://deb.nodesource.com/setup_21.x | sudo -E bash - && sudo apt-get install -y nodejs ```
 
 2. Install PM2
 ```npm install pm2@latest -g```
