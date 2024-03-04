@@ -30,9 +30,10 @@ cd 55GMS && npm install
 ```
 pm2 start index.js
 ```
-ONE LINER INSTALL
+
+### ONE LINER INSTALL
 ```
 sudo apt update && sudo apt update -y && curl -fsSL https://deb.nodesource.com/setup_21.x | sudo -E bash - && sudo apt-get install -y nodejs  && npm install pm2@latest -g && git clone https://github.com/55gms/55GMS.git && cd 55GMS && npm install && pm2 start index.js
-
+```
 For Port forwarding instructions, visit your routers settings, and for SSL and Custom domains, check out Nginx Proxy Manager
 
